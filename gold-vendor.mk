@@ -2259,7 +2259,6 @@ PRODUCT_PACKAGES += \
     libvow_comp_test \
     libvpu5 \
     libwa_rtdof \
-    libwifi-hal-mtk \
     libwpfa \
     libwvkeybox \
     libwvkeyboxext \
