@@ -16,5 +16,6 @@ $(call add-radio-file-sha1-checked,radio/spmfw.img,44496132b0f23a911e7a6a3feb5ec
 $(call add-radio-file-sha1-checked,radio/sspm.img,e638313596c462eb3437b1c08f825036ac1b376b)
 $(call add-radio-file-sha1-checked,radio/tee.img,2dd0436fcf988ebb988e1351efe4e7ba781323e2)
 $(call add-radio-file-sha1-checked,radio/preloader_raw.img,40e3c4d31163474cb2e945ab5670e6b807677358)
+$(call add-radio-file-sha1-checked,radio/lk.img,c691bbda11e67699bb856773137b769ff07c670a)
 
 endif
