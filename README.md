@@ -1,11 +1,11 @@
-# android_vendor_xiaomi_gold
+# Redmi Note 13 5G/13R Pro/POCO X6 Neo 5G (gold/iron) Vendor Tree
 
-Proprietary files for building RisingOS Revived for the Redmi Note 13 5G (`gold`). They are checked out at `vendor/xiaomi/gold`.
+Proprietary files for building RisingOS Revived for the Redmi Note 13 5G/13R Pro/POCO X6 Neo 5G (`gold`/`iron`). They are checked out at `vendor/xiaomi/gold`.
 
 | | |
 | --- | --- |
-| Device tree | [android_device_xiaomi_gold](https://github.com/ayusc/android_device_xiaomi_gold) |
-| How to build | [local_manifests](https://github.com/ayusc/local_manifests) |
+| Device tree | [android_device_xiaomi_gold](https://github.com/ayusc/android_device_xiaomi_gold/tree/seventeen) |
+| How to build | [local_manifests](https://github.com/ayusc/local_manifests/tree/seventeen) |
 
 ## Source
 
